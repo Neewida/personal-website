@@ -1,0 +1,204 @@
+.header {
+    padding-left: 60px;
+    padding-right: 60px;
+    height: 80px;
+}
+
+span {
+    color: orangered;
+}
+
+.icon {
+    color: white;
+    cursor: pointer;
+}
+
+.icon:hover {
+    color: orangered;
+    text-shadow: 0 0 25px orangered, 0 0 50px orangered;
+}
+
+.menu:hover {
+    color: orangered;
+}
+
+
+ul {
+    list-style: none;
+    margin-top: 0 !important;
+    margin-bottom: 0 ! important;
+}
+
+li {
+    margin-right: 20px;
+}
+
+a {
+    text-decoration: none !important;
+    padding-right: 20px;
+}
+
+.contact-link {
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    padding: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.contact-link:hover {
+    background-color: orangered;
+    box-shadow: 0 0 20px orangered;
+}
+
+
+.main {
+    display: flex;
+    padding-top: 100px;
+    align-items: center;
+    padding-left: 200px;
+    padding-bottom: 100px;
+}
+
+.content {
+    margin-left: 80px;
+}
+
+.image-container {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.image {
+    border-radius: 50%;
+    height: 500px;
+    object-fit: cover;
+
+}
+
+.title-1 {
+    font-size: 40px;
+}
+
+.title-2 {
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.title-3 {
+    font-size: 30px;
+}
+
+.title-4 {
+    color: rgb(125, 123, 123);
+    margin-bottom: 30px;
+    padding-top: 5px;
+}
+
+.hire-me {
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    height: 30px;
+    border-color: black;
+    margin-right: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+.hire-me:hover {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
+
+.experience {
+    color: white;
+    border-radius: 5px;
+    height: 30px;
+    background-color: orangered;
+    border-color: black;
+    padding-left: 10px;
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+.experience:hover {
+    background-color: white;
+    color: orangered;
+}
+
+
+.main-para {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 50px;
+    background-color: rgb(31, 31, 31);
+    color: white;
+}
+
+.sub-title {
+    width: 700px;
+}
+
+.heading {
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.sub-header-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.html {
+    background-color: white;
+    color: black;
+    border-radius: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-right: 40px;
+    border: none;
+}
+
+.html-icon {
+    height: 40px;
+}
+
+.css {
+    color: black;
+    border-radius: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: white;
+    border: none;
+    margin-right: 40px;
+}
+
+.css-icon {
+    height: 40px;
+}
+
+.script {
+    background-color: white;
+    color: black;
+    border-radius: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-right: 40px;
+    border: none;
+}
+
+.script-icon {
+    height: 40px;
+}
